@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    />
+    <title>TaskMaster</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header>
+      <div class="container">
+        <h1 class="title">TaskMaster</h1>
+          <h2 class="task-counter" id="task-remaining">Tasks Remaining:</h2>      
+      </div>
+    </header>
+
+    <main>
+      <section class="task-section">
+        <!-- Task Input Section  -->
+        <div class="task-card">
+          <h3 class="task-title">What needs to be done?</h3>
+          <div class="task-input-group">
+            <input
+              type="text"
+              placeholder="Add new task..."
+              class="input-task"
+              id="task-input"
+            />
+            <button class="add-task-btn" id="add-btn">Add task</button>
+          </div>
+        </div>
+
+        <!-- Search Section -->
+        <div class="search-card">
+          <div class="filter-input-group">
+            <i class="fa-solid fa-magnifying-glass search-icon"></i>
+            <input
+              type="text"
+              placeholder="Filter tasks..."
+              class="input-filter"
+              id="search-input"
+            />
+          </div>
+        </div>
+
+         <!-- Task section -->
+        <div id="task-list">
+       
+      </div>
+      </section>
+
+      
+    </main>
+
+
+    <script src="practice.js"></script>
+  </body>
+</html>
